@@ -14,7 +14,7 @@ Alt başlıktır. <br>
 **.P**<br>
 Paragraf boşluğudur.<br>
 **.IP "item"**<br>
-Paragrafa girintiyle başlar. "item" ifadesinde boşluk yoksa tırnaklara gerek yoktur.
+Paragrafa girintiyle başlar. "item" ifadesinde boşluk yoksa tırnaklara gerek yoktur.<br>
 **.HP**<br>
 Satırdan sonraki ilk girinti için kullanılır. <br>
 **.RE**<br>
