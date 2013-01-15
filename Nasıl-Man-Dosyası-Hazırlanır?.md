@@ -24,7 +24,7 @@ Koyu yazmayı sağlar.<br>
 **.I**<br>
 İtalik yazmayı sağlar. Bu pek çok terminalde altı çizili olarak gösterilir.<br>
 **.TP**<br>
-ifadesi sütunlu bir şekilde gösterir. Örneğin <br>
+ifadesi sütunlu bir şekilde gösterir. Örneğin: <br>
 <pre>.TP
 0
 if OK,
