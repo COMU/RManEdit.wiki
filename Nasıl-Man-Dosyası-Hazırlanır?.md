@@ -48,9 +48,8 @@ Yazının alt satıra geçmesini sağlar.<br>
 Nofill (used to suppress normal line filling; used for preformatted text)<br>
 **.fi**<br>
 Fill (used to resume normal line filling, usually after a .nf)<br>
-**./"**<br>
+**.\"**<br>
 Yorum satırı belirtir.
-
 
 
 
