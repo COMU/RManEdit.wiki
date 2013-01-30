@@ -11,8 +11,6 @@ Man dosyası hazırlarken kullanılan etiketler şunlardır:<br>
 Bölüm başlığıdır. Sola dayalı yazar ve arada boşluk bırakmaz. Eğer yazıda boşluk yoksa tırnaklara gerek yoktur.<br>
 **.SS  "text"** <br>
 Alt başlıktır. <br>
-**.P**<br>
-Paragraf boşluğudur.<br>
 **.IP "item"**<br>
 Paragrafa girintiyle başlar. "item" ifadesinde boşluk yoksa tırnaklara gerek yoktur.<br>
 **.HP**<br>
