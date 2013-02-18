@@ -1,5 +1,5 @@
 gem2deb rubygemini debian paketine dönüştüren bir araçtır.<br>
-Ruby uygulumalarını paketlerken Debian bu aracı tercih etmektedir ([bakınız](http://wiki.debian.org/Teams/Ruby/Packaging#gem2deb_as_the_preferred_packaging_tool_for_ruby_software)).
+Debian ruby uygulumalarını paketlerken bu aracı tercih etmektedir ([bakınız](http://wiki.debian.org/Teams/Ruby/Packaging#gem2deb_as_the_preferred_packaging_tool_for_ruby_software)).
 
 
 ##gem2deb Kurulumu
