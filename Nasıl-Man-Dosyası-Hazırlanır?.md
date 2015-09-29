@@ -1,4 +1,4 @@
-Man dosyaları aşağıdaki  gibi bölümlerden oluşur.
+Man dosyası aşağıdaki  gibi bölümlerden oluşur.
 * NAME
 * SYNOPSIS
 * DESCRIPTION
